@@ -20,6 +20,7 @@ Meus estudos de Python rumo à Inteligência Artificial
 | [`02_par_ou_impar.py`](aula02/02_par_ou_impar.py) | Pede um número e mostra o resto da divisão por 2 e se ele é par |
 | [`03_precedencia.py`](aula02/03_precedencia.py) | Treina a ordem de precedência dos operadores: adivinhe o resultado de cada linha antes de rodar |
 | [`04_potencias.py`](aula02/04_potencias.py) | Treina potências básicas e potência dupla (`**` é calculado da direita para a esquerda), com a previsão de cada resultado |
+| [`05_precedencia_desafios.py`](aula02/05_precedencia_desafios.py) | Desafios de precedência com `//`, `%`, `**`, comparações e arredondamento com `.format`, com a previsão de cada resultado |
 
 ## desafios
 
