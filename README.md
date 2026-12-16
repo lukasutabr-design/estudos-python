@@ -19,6 +19,7 @@ Meus estudos de Python rumo à Inteligência Artificial
 | [`01_calculadora.py`](aula02/01_calculadora.py) | Pede dois números inteiros e mostra o resultado das 7 operações aritméticas |
 | [`02_par_ou_impar.py`](aula02/02_par_ou_impar.py) | Pede um número e mostra o resto da divisão por 2 e se ele é par |
 | [`03_precedencia.py`](aula02/03_precedencia.py) | Treina a ordem de precedência dos operadores: adivinhe o resultado de cada linha antes de rodar |
+| [`04_potencias.py`](aula02/04_potencias.py) | Treina potências básicas e potência dupla (`**` é calculado da direita para a esquerda), com a previsão de cada resultado |
 
 ## desafios
 
