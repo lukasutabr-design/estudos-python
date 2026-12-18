@@ -22,6 +22,12 @@ Meus estudos de Python rumo à Inteligência Artificial
 | [`04_potencias.py`](aula02/04_potencias.py) | Treina potências básicas e potência dupla (`**` é calculado da direita para a esquerda), com a previsão de cada resultado |
 | [`05_precedencia_desafios.py`](aula02/05_precedencia_desafios.py) | Desafios de precedência com `//`, `%`, `**`, comparações e arredondamento com `.format`, com a previsão de cada resultado |
 
+## Aula 3 – Módulos
+
+| Arquivo | O que faz |
+| --- | --- |
+| [`01_porcao_inteira.py`](aula03/01_porcao_inteira.py) | Lê um número real e mostra a sua porção inteira usando `math.trunc` |
+
 ## desafios
 
 | Arquivo | O que faz |
