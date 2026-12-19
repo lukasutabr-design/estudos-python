@@ -27,6 +27,7 @@ Meus estudos de Python rumo à Inteligência Artificial
 | Arquivo | O que faz |
 | --- | --- |
 | [`01_porcao_inteira.py`](aula03/01_porcao_inteira.py) | Lê um número real e mostra a sua porção inteira usando `math.trunc` |
+| [`02_hipotenusa.py`](aula03/02_hipotenusa.py) | Lê os dois catetos de um triângulo retângulo e mostra a hipotenusa usando `math.sqrt` (teorema de Pitágoras) |
 
 ## desafios
 
