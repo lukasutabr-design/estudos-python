@@ -2,8 +2,8 @@
 # Leia o comprimento dos dois catetos de um triângulo retângulo e mostre o comprimento da hipotenusa.
 
 import math
-C1=float(input('Qual e o comprimeito do cateto'))
-C2=float(input('Qual e o segundo compriemnto'))
+C1=float(input('Qual é o comprimento do primeiro cateto? '))
+C2=float(input('Qual é o comprimento do segundo cateto? '))
 R=(C1*C1)+(C2*C2)
 I=math.sqrt(R)
-print('A impotenusa e {}'.format(I))
+print('A hipotenusa é {}'.format(I))
