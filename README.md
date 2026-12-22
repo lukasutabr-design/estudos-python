@@ -34,6 +34,7 @@ Meus estudos de Python rumo à Inteligência Artificial
 | Arquivo | O que faz |
 | --- | --- |
 | [`01_nome_completo.py`](aula04/01_nome_completo.py) | Lê o nome completo e mostra em maiúsculas (`upper`), em minúsculas (`lower`) e quantas letras ele tem sem os espaços (`split`, `join` e `len`) |
+| [`03_separando_digitos.py`](aula04/03_separando_digitos.py) | Lê um número e mostra a unidade, a dezena, a centena e o milhar separados, usando `//` e `%` |
 
 ## desafios
 
