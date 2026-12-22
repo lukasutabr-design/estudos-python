@@ -29,6 +29,12 @@ Meus estudos de Python rumo à Inteligência Artificial
 | [`01_porcao_inteira.py`](aula03/01_porcao_inteira.py) | Lê um número real e mostra a sua porção inteira usando `math.trunc` |
 | [`02_hipotenusa.py`](aula03/02_hipotenusa.py) | Lê os dois catetos de um triângulo retângulo e mostra a hipotenusa usando `math.sqrt` (teorema de Pitágoras) |
 
+## Aula 4 – Manipulando texto
+
+| Arquivo | O que faz |
+| --- | --- |
+| [`01_nome_completo.py`](aula04/01_nome_completo.py) | Lê o nome completo e mostra em maiúsculas (`upper`), em minúsculas (`lower`) e quantas letras ele tem sem os espaços (`split`, `join` e `len`) |
+
 ## desafios
 
 | Arquivo | O que faz |
